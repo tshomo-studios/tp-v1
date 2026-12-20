@@ -20,6 +20,21 @@ p {
   display: block;
 }
 
+.brand-logo {
+  position: fixed;
+  top: 1.25rem;
+  left: 1.25rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  z-index: 3;
+}
+
+.brand-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 nav {
   position: fixed;
   top: 1rem;
@@ -35,19 +50,6 @@ nav {
   gap: 1rem;
   transform: translateX(-50%);
   z-index: 2;
-}
-
-.site-name a {
-  width: 2.5rem;
-  display: block;
-}
-
-.site-name img {
-  display: block;
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: 50%;
-  object-fit: cover;
 }
 
 .nav-links {
