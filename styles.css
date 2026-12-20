@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Righteous&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "DM Mono";
+}
+
+a,
+p {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 0.9;
+  display: block;
+}
+
+nav {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  width: min(32rem, calc(100% - 2rem));
+  padding: 0.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: rgba(16, 16, 16, 0.94);
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.site-name a {
+  width: 2.5rem;
+  display: block;
+}
+
+.site-name img {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 0.2rem;
+}
+
+.nav-links a {
+  padding: 0.75rem 0.65rem;
+  color: #fff;
+  white-space: nowrap;
+  transition: color 180ms ease, background-color 180ms ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+  color: #111;
+  background: #fff;
+  border-radius: 999px;
+}
+
+.nav-links .contact-link {
+  padding-inline: 1.35rem;
+  color: #111;
+  background: #fff;
+  border-radius: 999px;
+}
+
+.nav-links .contact-link:hover,
+.nav-links .contact-link:focus-visible {
+  color: #fff;
+  background: #d8d8d8;
+}
+
+@media (max-width: 30rem) {
+  .nav-links a:not(.contact-link) {
+    display: none;
+  }
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 2;
+}
